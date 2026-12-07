@@ -4,7 +4,7 @@
 
 ## 使い方
 
-GitHub Pagesで公開後は、 https://rinsan1120.github.io/Flowloom/ を開きます。
+GitHub Pagesで公開後は、 https://flowloom.rinsan1120.com/ を開きます。
 
 1. **JSONを開く**、またはJSONファイルを画面へドラッグ＆ドロップします。初回は「小さな図書室」のサンプルでも試せます。
 2. 上部の **画面遷移／業務フロー** を切り替えます。業務フローはプルダウンから対象フローを選択できます。
@@ -98,7 +98,7 @@ npm run preview
 
 リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にしてください。公開前にこの設定が必要な場合があります。
 
-PagesのURLは https://rinsan1120.github.io/Flowloom/ です（デプロイ成功後）。
+PagesのURLは https://flowloom.rinsan1120.com/ です（デプロイ成功後）。
 
 ブラウザスモークテストは実際のChromiumで、サンプルの読込、画面と業務フローの切り替え、遷移線、ドラッグ配置、JSON保存と再読込を確認します。
 
