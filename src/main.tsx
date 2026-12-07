@@ -30,6 +30,9 @@ const nodeTypes = { card: Card }; const edgeTypes = { routed: RoutedEdge };
 const AI_PROMPT = `あなたはアプリの設計を「Flowloom JSON」という形式に整理するアシスタントです。
 私が説明するアプリについて、画面遷移図と業務フロー図を次の形式のJSONで出力してください。
 
+# 図にするアプリについて
+（ここに対象アプリの概要、画面の一覧、各画面でできる操作、画面同士のつながり、業務の流れを書く。既存のアプリの説明資料や画面一覧があれば、それを貼ってもよい）
+
 # 形式（schemaVersion "1.0"）
 {
   "schemaVersion": "1.0",
@@ -57,9 +60,7 @@ const AI_PROMPT = `あなたはアプリの設計を「Flowloom JSON」という
 - flows の steps は工程の並び。分岐・合流・ループがある場合は links で工程同士を結ぶ（links を省略すると steps の順に直列でつながる）。
 - layout は空のままにする（配置は後で人が整える）。
 - 出力はJSONのみ。前置き・解説などの文章は付けない。
-
-# 図にするアプリについて
-（ここに対象アプリの概要、画面の一覧、各画面でできる操作、画面同士のつながり、業務の流れを書く。既存のアプリの説明資料や画面一覧があれば、それを貼ってもよい）`;
+`;
 function AiPromptHelp() {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
