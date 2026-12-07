@@ -64,7 +64,7 @@ try {
     mimeType: 'application/json',
     buffer: Buffer.from(JSON.stringify(moved))
   });
-  await page.getByRole('button', { name: '配置を維持して適用' }).click();
+  await page.getByRole('button', { name: '配置を維持して読み込む' }).click();
   await page.getByText('読み込む内容を確認').waitFor({ state: 'hidden' });
   const afterReload = await downloadJson(page);
   assert.deepEqual(afterReload.layout.screens.home, moved.layout.screens.home);
